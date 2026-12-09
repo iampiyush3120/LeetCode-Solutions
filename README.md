@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
+| [2301-match-substring-after-replacement](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2301-match-substring-after-replacement](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2390-removing-stars-from-a-string](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0904-fruit-into-baskets](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
+| [2301-match-substring-after-replacement](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Stack
@@ -334,4 +337,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/iampiyush3120/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
